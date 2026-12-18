@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.racemod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["PlayerHungerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

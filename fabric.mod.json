@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "racemod",
+  "version": "${version}",
+  "name": "Мод на расы",
+  "description": "Расы, дерево прокачки и задания.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.racemod.RaceMod"],
+    "client": ["com.racemod.client.RaceModClient"]
+  },
+  "mixins": ["racemod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
